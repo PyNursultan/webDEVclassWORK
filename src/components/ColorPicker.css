@@ -1,0 +1,49 @@
+.color {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.color_box {
+  width: 140px;
+  height: 140px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.color_btns {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.color_btn {
+  width: 60px;
+  height: 40px;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.15s, opacity 0.15s
+}
+
+.color_btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.color_btn--red {
+  background: red;
+}
+
+.color_btn--green {
+  background: green;
+}
+
+.color_btn--blue {
+  background: blue;
+}
